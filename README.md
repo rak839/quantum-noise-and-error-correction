@@ -1,1 +1,1 @@
-# quantum-noise-and-error-correction
+Project overview and final summary
